@@ -1,17 +1,29 @@
-# Hi, I’m Edgar Arakelyan 👋
+# Edgar Arakelyan
 
-I build mobile apps, web products, and developer tools. Lately I’ve been exploring how AI agents can help developers find bugs and write better tests.
+I’m a senior software engineer building mobile apps, web products, and tools for developers. One question drives much of my work with AI agents. **How can we tell when a code change actually works?**
 
 ## What I’m building
 
-- **[Postmelio](https://postmelio.com)** — A workspace for drafting social posts with AI and scheduling them across platforms.
-- **ioTest** — A terminal tool that uses Claude and mutation testing to find bugs your test suite might miss.
-- **Mafia** — A real-time multiplayer game with voice chat. I use Flutter, Socket.IO, and LiveKit to keep players connected.
+### ioTest · AI-assisted testing
 
-## What I use
+A command-line tool that helps developers find gaps in their test suites. It pairs mutation testing with AI-assisted analysis to explain which changes slipped past the tests and where to look next.
 
-I work mostly in **Swift** and **Flutter** on mobile, **React** and **TypeScript** on the web, and **Ktor** or **NestJS** with **PostgreSQL** on the backend.
+For example, if changing `>=` to `>` leaves every test green, the suite may be missing a check at the boundary.
 
-I use **Codex** and **Claude Code** daily and experiment with custom skills, MCP integrations, and ways to split work between agents.
+### [Postmelio](https://postmelio.com) · Social publishing
 
-[LinkedIn](https://www.linkedin.com/in/edgar-arakelyan-ios) · [Email](mailto:edgar.araqelyan505@gmail.com)
+I built a workspace for drafting posts with AI and scheduling them across social platforms. The Kotlin backend uses structured model responses so the editor can work with predictable fields instead of parsing free-form text.
+
+### Mafia · Real-time multiplayer
+
+A multiplayer game with live voice chat. The part I find most interesting is what happens when a player drops offline mid-round. I use integration tests to check that a returning player rejoins the game with the correct state.
+
+## How I work
+
+I split tasks between AI agents for implementation, debugging, and review. I use repository-specific instructions and MCP integrations to give each agent the context it needs, then check the results with automated tests and code review.
+
+On mobile, I work with **Swift**, **SwiftUI**, and **Flutter**. For web apps and services, I use **TypeScript**, **React**, **Kotlin**, **Ktor**, and **PostgreSQL**.
+
+---
+
+Working on developer tools, AI agents, or mobile systems? [Get in touch](mailto:edgar.araqelyan505@gmail.com).
