@@ -1,98 +1,43 @@
-<div align="center">
-
 # Edgar Arakelyan
 
-### Senior Mobile Engineer · Yerevan, Armenia
+**Senior Software Engineer · AI Engineering & Agent Orchestration**
 
-Mobile apps. Clear architecture. Reliable experiences.
+Yerevan, Armenia (UTC+4) · Available for remote B2B contracts · [LinkedIn](https://www.linkedin.com/in/edgar-arakelyan-ios) · [Email](mailto:edgar.araqelyan505@gmail.com)
 
-![Animated iOS engineering banner](assets/ios-engineering.gif)
+I build software for workforce management and banking. Over the past 5+ years, I’ve worked on everything from offline sync on mobile devices to shared infrastructure for eight banking and lending apps serving **50,000+ users**.
 
-[![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)](#technology-toolbox)
-[![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)](#technology-toolbox)
-[![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)](#technology-toolbox)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/edgar-arakelyan-ios)
-[![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:edgar.araqelyan505@gmail.com)
+At **InConceptLabs**, I’m integrating an AI agent into MobiClocks so people can ask questions about their workforce and carry out tasks in plain language.
 
-</div>
+## Selected projects
 
-## About me
+### [Postmelio](https://postmelio.com) · Social media management
 
-I build native iOS applications with Swift, UIKit, and SwiftUI. My experience spans mobile banking, workforce management, and location tracking, where performance, data consistency, and platform behavior matter as much as the interface.
+I built the React and TypeScript app, the admin interface, and the Kotlin/Ktor backend. Postmelio uses Gemini and OpenRouter to generate content in a structured format and supports automated scheduling across social platforms. I also wrote seven agent skills for the repository, covering areas such as authentication, database changes, and validation.
 
-My mobile engineering focus also includes Flutter and Kotlin Multiplatform (KMM): composing interfaces with Dart and Flutter, sharing business logic between iOS and Android with Kotlin, and keeping platform-specific integrations clear and maintainable.
+### ioTest · Developer tools
 
-I enjoy turning complex app requirements into focused modules, making asynchronous code easier to reason about, and tracking down the production issues that only appear on real devices. My work also includes shared app platforms, developer tooling, code reviews, and mentoring.
+I built a TypeScript CLI that uses Claude to investigate failures and audit tests. It combines coverage reports with mutation testing to answer a practical question — if the code changes in a way that introduces a bug, will the tests catch it?
 
-## What I work on
+### Mafia · Real-time multiplayer
 
-| Area | Engineering focus |
+I built a Flutter client and a NestJS backend with Socket.IO for game events and LiveKit for voice chat. I wrote integration tests for state changes and reconnects so players can rejoin a session after losing their connection.
+
+## Production engineering
+
+- **Location tracking** — At InConceptLabs, I profiled Core Location and background tasks, reducing GPS noise by **50–70%** and background battery use by **10–20%**.
+- **On-device verification** — I built facial verification and liveness detection with TensorFlow Lite and reused camera buffers to reduce memory use.
+- **Offline sync** — I used Realm and Swift actors to keep concurrent updates consistent when connectivity drops.
+- **Banking infrastructure** — At Armsoft, I designed a shared networking framework for token management, request signing, Keychain storage, and API errors. Migrating legacy networking code to Swift structured concurrency resolved the threading crashes we had observed.
+
+## How I work with agents
+
+I use Codex and Claude Code daily. I give an orchestrator agent the repository context and use specialized subagents for focused tasks such as debugging, implementation, and review. I configure skills, custom commands, and Model Context Protocol (MCP) integrations, then check the changes through code review and automated tests.
+
+## Tools I use
+
+| Area | Technologies |
 | --- | --- |
-| Architecture | Modular Swift packages, explicit dependency boundaries, reusable foundations across multiple apps |
-| Concurrency & data | Structured concurrency, actor isolation, offline synchronization, local persistence |
-| Native capabilities | Background location, document capture, on-device face verification, widgets, Live Activities |
-| Performance | Memory profiling, camera frame processing, UI responsiveness, battery-aware background work |
-| Product delivery | Subscriptions, purchase restoration, automated tests, repeatable releases, production diagnostics |
-
-## Technology toolbox
-
-<div align="center">
-<img src="assets/flutter.gif" alt="Flutter animation: Dart powering a responsive widget interface" width="430" />
-<img src="assets/kmm.gif" alt="Kotlin Multiplatform animation: shared Kotlin logic connecting iOS and Android" width="430" />
-</div>
-
-**Languages & interface**
-
-Swift · SwiftUI · UIKit · Combine · RxSwift
-
-**Android & cross-platform**
-
-Android · Kotlin Multiplatform (KMM) · Flutter
-
-**Flutter focus**
-
-Dart · Widget composition · Responsive layouts · State management · Async programming · REST API integration · Navigation · Unit & widget testing
-
-**Kotlin Multiplatform focus**
-
-Kotlin · Shared business logic · Common & platform-specific modules · Coroutines · Flow · expect/actual declarations · Swift interoperability · Shared-code testing
-
-**Architecture & concurrency**
-
-MVVM · VIPER · Modular architecture · Dependency injection · Swift Package Manager · async/await · Actors · Swift macros
-
-**Networking & persistence**
-
-URLSession · Moya · Realm · Offline synchronization · Keychain
-
-**Apple frameworks & on-device ML**
-
-CoreLocation · Background Tasks · Vision · TensorFlow Lite · WidgetKit · Live Activities
-
-**Backend & monetization**
-
-Firebase Authentication · Cloud Functions · Cloud Storage · Cloud Messaging · Firebase Security Rules · StoreKit 2 · RevenueCat
-
-**Quality & delivery**
-
-XCTest · Instruments · Xcode Memory Graph · Fastlane · GitHub Actions · Xcode Cloud · TestFlight · Crashlytics · Bugfender
-
-## How I approach engineering
-
-![Animated mobile engineering workflow: design, build, test, profile, ship](assets/workflow.gif)
-
-- Give each module a clear responsibility and make dependencies visible.
-- Treat offline behavior and shared state as design decisions from the start.
-- Profile performance and resource use on devices, then improve what the measurements show.
-- Use automation to make testing, feature setup, and releases repeatable.
-- Keep code reviews practical: correctness, maintainability, and the experience users receive.
-
----
-
-<div align="center">
-
-**Let's connect**
-
-[LinkedIn](https://www.linkedin.com/in/edgar-arakelyan-ios) · [Email](mailto:edgar.araqelyan505@gmail.com)
-
-</div>
+| AI | Codex, Claude Code, MCP, Gemini, OpenRouter, TensorFlow Lite |
+| Web & backend | TypeScript, React, Node.js, NestJS, Kotlin, Ktor, PostgreSQL, Prisma |
+| Mobile | Swift, SwiftUI, UIKit, Kotlin Multiplatform, Compose Multiplatform, Dart, Flutter, Firebase |
+| Testing & delivery | Playwright, Vitest, XCTest, Docker, GitHub Actions, Xcode Cloud |
